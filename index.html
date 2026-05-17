@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Assignment Chapters 17-20</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1{
+            background-color: blue;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .box{
+            background-color: white;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        pre{
+            background-color: #eeeeee;
+            padding: 10px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<h1>JavaScript Assignment Chapters 17-20</h1>
+
+<div class="box">
+
+<h2>Question 1</h2>
+
+<p>
+Declare and initialize an empty multidimensional array.
+(Array of arrays)
+</p>
+
+<pre id="q1"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 2</h2>
+
+<p>
+Declare and initialize a multidimensional array representing the following matrix:
+</p>
+
+<pre>
+0 1 2 3
+1 0 1 2
+2 1 0 1
+</pre>
+
+<pre id="q2"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 3</h2>
+
+<p>
+Write a program to print numeric counting from 1 to 10.
+</p>
+
+<pre id="q3"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 4</h2>
+
+<p>
+Write a program to print multiplication table of any number using for loop.
+Table number & length should be taken as an input from user.
+</p>
+
+<pre id="q4"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 5</h2>
+
+<p>
+Write a program to print items of the following array using for loop:
+</p>
+
+<pre>
+fruits = ["apple", "banana", "mango", "orange", "strawberry"]
+</pre>
+
+<pre id="q5"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 6</h2>
+
+<p>
+Generate the following series in your browser.
+</p>
+
+<pre id="q6"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 7</h2>
+
+<p>
+You have an array:
+</p>
+
+<pre>
+A = ["cake", "apple pie", "cookie", "chips", "patties"]
+</pre>
+
+<p>
+Write a program to enable “search by user input” in an array.
+After searching, prompt the user whether the given item is found in the list or not.
+</p>
+
+<pre id="q7"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 8</h2>
+
+<p>
+Write a program to identify the largest number in the given array.
+</p>
+
+<pre>
+A = [24, 53, 78, 91, 12]
+</pre>
+
+<pre id="q8"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 9</h2>
+
+<p>
+Write a program to identify the smallest number in the given array.
+</p>
+
+<pre>
+A = [24, 53, 78, 91, 12]
+</pre>
+
+<pre id="q9"></pre>
+
+</div>
+
+
+<div class="box">
+
+<h2>Question 10</h2>
+
+<p>
+Write a program to print multiples of 5 ranging 1 to 100.
+</p>
+
+<pre id="q10"></pre>
+
+</div>
+
+
+<script>
+
+    // Question 1
+
+    var arr = [];
+
+    document.getElementById("q1").innerHTML = arr;
+
+
+
+    // Question 2
+
+    var matrix = [
+        [0,1,2,3],
+        [1,0,1,2],
+        [2,1,0,1]
+    ];
+
+    var output2 = "";
+
+    for(var i=0; i<matrix.length; i++){
+
+        output2 = output2 + matrix[i] + "<br>";
+
+    }
+
+    document.getElementById("q2").innerHTML = output2;
+
+
+
+    // Question 3
+
+    var output3 = "";
+
+    for(var i=1; i<=10; i++){
+
+        output3 = output3 + i + " ";
+
+    }
+
+    document.getElementById("q3").innerHTML = output3;
+
+
+
+    // Question 4
+
+    var number = prompt("Enter table number");
+
+    var length = prompt("Enter table length");
+
+    var output4 = "";
+
+    for(var i=1; i<=length; i++){
+
+        output4 = output4 + number + " x " + i + " = " + number*i + "<br>";
+
+    }
+
+    document.getElementById("q4").innerHTML = output4;
+
+
+
+    // Question 5
+
+    var fruits = ["apple", "banana", "mango", "orange", "strawberry"];
+
+    var output5 = "";
+
+    for(var i=0; i<fruits.length; i++){
+
+        output5 = output5 + "Element at index " + i + " is " + fruits[i] + "<br>";
+
+    }
+
+    document.getElementById("q5").innerHTML = output5;
+
+
+
+    // Question 6
+
+    var counting = "";
+    var reverse = "";
+    var even = "";
+    var odd = "";
+    var series = "";
+
+    for(var i=1; i<=15; i++){
+
+        counting = counting + i + ", ";
+
+    }
+
+    for(var i=10; i>=1; i--){
+
+        reverse = reverse + i + ", ";
+
+    }
+
+    for(var i=0; i<=20; i=i+2){
+
+        even = even + i + ", ";
+
+    }
+
+    for(var i=1; i<20; i=i+2){
+
+        odd = odd + i + ", ";
+
+    }
+
+    for(var i=2; i<=20; i=i+2){
+
+        series = series + i + "k, ";
+
+    }
+
+    document.getElementById("q6").innerHTML =
+    "Counting: <br>" + counting + "<br><br>" +
+    "Reverse Counting: <br>" + reverse + "<br><br>" +
+    "Even: <br>" + even + "<br><br>" +
+    "Odd: <br>" + odd + "<br><br>" +
+    "Series: <br>" + series;
+
+
+
+    // Question 7
+
+    var bakery = ["cake", "apple pie", "cookie", "chips", "patties"];
+
+    var item = prompt("Welcome to bakery. What do you want?");
+
+    var check = false;
+
+    for(var i=0; i<bakery.length; i++){
+
+        if(item == bakery[i]){
+
+            check = true;
+
+            document.getElementById("q7").innerHTML =
+            item + " is available at index " + i;
+
+        }
+
+    }
+
+    if(check == false){
+
+        document.getElementById("q7").innerHTML =
+        item + " is not available in bakery";
+
+    }
+
+
+
+    // Question 8
+
+    var arr1 = [24,53,78,91,12];
+
+    var largest = arr1[0];
+
+    for(var i=0; i<arr1.length; i++){
+
+        if(arr1[i] > largest){
+
+            largest = arr1[i];
+
+        }
+
+    }
+
+    document.getElementById("q8").innerHTML =
+    "Largest Number is: " + largest;
+
+
+
+    // Question 9
+
+    var arr2 = [24,53,78,91,12];
+
+    var smallest = arr2[0];
+
+    for(var i=0; i<arr2.length; i++){
+
+        if(arr2[i] < smallest){
+
+            smallest = arr2[i];
+
+        }
+
+    }
+
+    document.getElementById("q9").innerHTML =
+    "Smallest Number is: " + smallest;
+
+
+
+    // Question 10
+
+    var output10 = "";
+
+    for(var i=5; i<=100; i=i+5){
+
+        output10 = output10 + i + ", ";
+
+    }
+
+    document.getElementById("q10").innerHTML = output10;
+
+</script>
+
+</body>
+</html>
+
